@@ -1,4 +1,3 @@
-
 # Data Quality Monitor
 
 A practical data-quality validation application prototype built for Microsoft Fabric.
@@ -8,10 +7,11 @@ Data Quality Monitor provides a workspace for managing validation rules, running
 **Built by:** Olufemi Olamoyegun  
 **Version:** 1.0.0
 
-- **Live application:** [Open Data Quality Monitor](https://legal-flame-e535066b79-southafricanorth.webapp.fabricapps.net/)
-- **Community discussion:** [Data Quality Monitor – Microsoft Fabric Community](https://community.fabric.microsoft.com/discussions/pbi_fabricappsgallery/data-quality-monitor-%E2%80%93-a-practical-data-quality-validation-app-for-microsoft-fab/5405401)
+**Live application:** [Open Data Quality Monitor](https://legal-flame-e535066b79-southafricanorth.webapp.fabricapps.net)
 
-![Data Quality Monitor demo](./DataDays_Fabric_App.gif)
+**Community discussion:** [Data Quality Monitor – Microsoft Fabric Community](https://community.fabric.microsoft.com/discussions/pbi_fabricappgallery/data-quality-monitor-%E2%80%93-a-practical-data-quality-validation-app-for-microsoft-fab/5405401)
+
+![Data Quality Monitor demo](./Data%20Days%20Fabric%20App.gif)
 
 ## Overview
 
@@ -98,73 +98,3 @@ Clone the repository:
 ```bash
 git clone https://github.com/olufemi-builds/data-quality-monitor.git
 cd data-quality-monitor
-```
-
-Install dependencies:
-
-```bash
-npm install
-```
-
-Start the application using the Rayfin development workflow:
-
-```bash
-npm run dev
-```
-
-To run the frontend Vite development server directly:
-
-```bash
-npm run dev:frontend
-```
-
-Follow the Rayfin authentication and development setup requirements where prompted.
-
-## Available Commands
-
-Run these commands from the repository root:
-
-| Command | Purpose |
-|---|---|
-| `npm run dev` | Start the Rayfin development workflow |
-| `npm run dev:frontend` | Start the frontend development server |
-| `npm run typecheck` | Run TypeScript project checks |
-| `npm run lint` | Run ESLint |
-| `npm test` | Run the automated test suite |
-| `npm run build` | Build the application |
-| `npm run preview` | Preview the frontend production build |
-
-## Current Implementation Scope and Limitations
-
-Data Quality Monitor is a functional application prototype, not yet a production-connected data-quality platform.
-
-- **Data source:** Uses a synthetic retail operations dataset.
-- **Validation execution:** Runs locally in the application.
-- **Fabric integration:** Live Fabric data-source integration has not yet been implemented.
-- **Persistence:** Validation runs, issue changes, and rule state are held in application memory and reset when the application reloads.
-- **Automated tests:** The existing test suite covers application components and supporting functionality. It should not be interpreted as dedicated automated test coverage for every validation rule.
-- **Authentication:** The deployed Fabric application uses Microsoft Fabric authentication.
-
-These limitations describe the current demonstration scope.
-
-## Why This Project?
-
-Data-quality problems can undermine analytics and reporting before they become visible to business users.
-
-The goal of Data Quality Monitor is to make data-quality results visible, actionable, and easier to investigate through a practical application experience.
-
-This project was developed as a contribution to **Data Days: AI @Work**.
-
-## Attribution and Licensing
-
-This application was built using Microsoft's Rayfin-based application architecture and starter-template material.
-
-The repository retains the existing Microsoft copyright and MIT licence notice. Microsoft-originated framework and template material should retain its applicable attribution and licence notices.
-
-The application-specific implementation is by Olufemi Olamoyegun. Refer to the applicable licence and third-party notices before reusing or redistributing the source code.
-
----
-
-**Project:** Data Quality Monitor  
-**Author:** Olufemi Olamoyegun  
-**Version:** 1.0.0
