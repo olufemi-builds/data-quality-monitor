@@ -7,8 +7,11 @@ Data Quality Monitor provides a workspace for managing validation rules, checkin
 **Built by:** Olufemi Olamoyegun
 **Version:** 1.0.0
 
+
 - **Live application:** [Open Data Quality Monitor](https://legal-flame-e535066b79-southafricanorth.webapp.fabricapps.net)
 - **Community discussion:** [Data Quality Monitor – Microsoft Fabric Community](https://community.fabric.microsoft.com/discussions/pbi_fabricappsgallery/data-quality-monitor-%E2%80%93-a-practical-data-quality-validation-app-for-microsoft-fab/5405401)
+
+![Data Quality Monitor demo](Data_Days_Fabric_App.gif)
 
 ## Overview
 
@@ -47,7 +50,7 @@ The demonstration produces the following example result:
 The score is calculated from the validation results and is not a fixed or permanently stored value.
 
 ### 3. Issue Investigation
-
+Live application (requires Microsoft Fabric sign-in): [Open Data Quality Monitor](https://legal-flame-e535066b79-southafricanorth.webapp.fabricapps.net/)
 - Identifies problematic records and fields.
 - Classifies findings by severity: Critical, High, and Medium.
 - Displays failed values and validation messages.
