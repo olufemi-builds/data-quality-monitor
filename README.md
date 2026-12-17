@@ -8,10 +8,10 @@ Data Quality Monitor provides a workspace for managing validation rules, running
 **Built by:** Olufemi Olamoyegun  
 **Version:** 1.0.0
 
-- **Live application:** [Open Data Quality Monitor](https://legal-flame-e535066b79-southafricanorth.webapp.fabricapps.net)
+- **Live application:** [Open Data Quality Monitor](https://legal-flame-e535066b79-southafricanorth.webapp.fabricapps.net/)
 - **Community discussion:** [Data Quality Monitor – Microsoft Fabric Community](https://community.fabric.microsoft.com/discussions/pbi_fabricappsgallery/data-quality-monitor-%E2%80%93-a-practical-data-quality-validation-app-for-microsoft-fab/5405401)
 
-![Data Quality Monitor demo](DataDays_Fabric_App.gif)
+![Data Quality Monitor demo](./DataDays_Fabric_App.gif)
 
 ## Overview
 
@@ -127,7 +127,7 @@ Run these commands from the repository root:
 | Command | Purpose |
 |---|---|
 | `npm run dev` | Start the Rayfin development workflow |
-| `npm run dev:frontend` | Start the frontend Vite development server |
+| `npm run dev:frontend` | Start the frontend development server |
 | `npm run typecheck` | Run TypeScript project checks |
 | `npm run lint` | Run ESLint |
 | `npm test` | Run the automated test suite |
