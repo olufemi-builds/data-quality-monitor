@@ -1,23 +1,23 @@
+
 # Data Quality Monitor
 
 A practical data-quality validation application prototype built for Microsoft Fabric.
 
-Data Quality Monitor provides a workspace for managing validation rules, checking data quality, investigating failed checks, and reviewing validation results.
+Data Quality Monitor provides a workspace for managing validation rules, running data-quality checks, investigating failed records, and reviewing validation results.
 
-**Built by:** Olufemi Olamoyegun
+**Built by:** Olufemi Olamoyegun  
 **Version:** 1.0.0
-
 
 - **Live application:** [Open Data Quality Monitor](https://legal-flame-e535066b79-southafricanorth.webapp.fabricapps.net)
 - **Community discussion:** [Data Quality Monitor – Microsoft Fabric Community](https://community.fabric.microsoft.com/discussions/pbi_fabricappsgallery/data-quality-monitor-%E2%80%93-a-practical-data-quality-validation-app-for-microsoft-fab/5405401)
 
-![Data Quality Monitor demo](DataDays_Fabric_App.gif) 
+![Data Quality Monitor demo](DataDays_Fabric_App.gif)
 
 ## Overview
 
 Data Quality Monitor demonstrates how data-quality checks can be organized into configurable rules, validation runs, and actionable issues.
 
-The current prototype uses a synthetic retail operations dataset containing 12 records. Users can enable or disable validation rules, execute checks, inspect failed records, and mark issues as resolved.
+The current prototype uses a synthetic retail operations dataset containing 12 records. Users can enable or disable validation rules, execute checks, inspect failed records, and mark identified issues as resolved.
 
 ## Features
 
@@ -25,7 +25,7 @@ The current prototype uses a synthetic retail operations dataset containing 12 r
 
 - Seven configurable validation rules.
 - Rules covering completeness, uniqueness, validity, and consistency.
-- Enable or disable individual rules.
+- Ability to enable or disable individual rules.
 
 ### 2. Data Validation
 
@@ -47,10 +47,10 @@ The demonstration produces the following example result:
 | Failed checks | 7 |
 | Quality score | 92% |
 
-The score is calculated from the validation results and is not a fixed or permanently stored value.
+The quality score is calculated from the validation results and is not a fixed or permanently stored value.
 
 ### 3. Issue Investigation
-Live application (requires Microsoft Fabric sign-in): [Open Data Quality Monitor](https://legal-flame-e535066b79-southafricanorth.webapp.fabricapps.net/)
+
 - Identifies problematic records and fields.
 - Classifies findings by severity: Critical, High, and Medium.
 - Displays failed values and validation messages.
@@ -75,7 +75,7 @@ The application uses Microsoft's Rayfin-based architecture for its Fabric applic
 
 ## Architecture and Source Files
 
-The main application-specific implementation is organized around:
+The main application-specific implementation is organized around the following files:
 
 | File | Responsibility |
 |---|---|
@@ -127,7 +127,7 @@ Run these commands from the repository root:
 | Command | Purpose |
 |---|---|
 | `npm run dev` | Start the Rayfin development workflow |
-| `npm run dev:frontend` | Start the frontend development server |
+| `npm run dev:frontend` | Start the frontend Vite development server |
 | `npm run typecheck` | Run TypeScript project checks |
 | `npm run lint` | Run ESLint |
 | `npm test` | Run the automated test suite |
@@ -138,11 +138,12 @@ Run these commands from the repository root:
 
 Data Quality Monitor is a functional application prototype, not yet a production-connected data-quality platform.
 
-- **Data source:** Uses synthetic retail operations data.
+- **Data source:** Uses a synthetic retail operations dataset.
 - **Validation execution:** Runs locally in the application.
 - **Fabric integration:** Live Fabric data-source integration has not yet been implemented.
 - **Persistence:** Validation runs, issue changes, and rule state are held in application memory and reset when the application reloads.
 - **Automated tests:** The existing test suite covers application components and supporting functionality. It should not be interpreted as dedicated automated test coverage for every validation rule.
+- **Authentication:** The deployed Fabric application uses Microsoft Fabric authentication.
 
 These limitations describe the current demonstration scope.
 
@@ -164,6 +165,6 @@ The application-specific implementation is by Olufemi Olamoyegun. Refer to the a
 
 ---
 
-**Project:** Data Quality Monitor
-**Author:** Olufemi Olamoyegun
+**Project:** Data Quality Monitor  
+**Author:** Olufemi Olamoyegun  
 **Version:** 1.0.0
