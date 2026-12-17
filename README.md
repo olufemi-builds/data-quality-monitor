@@ -11,7 +11,7 @@ Data Quality Monitor provides a workspace for managing validation rules, checkin
 - **Live application:** [Open Data Quality Monitor](https://legal-flame-e535066b79-southafricanorth.webapp.fabricapps.net)
 - **Community discussion:** [Data Quality Monitor – Microsoft Fabric Community](https://community.fabric.microsoft.com/discussions/pbi_fabricappsgallery/data-quality-monitor-%E2%80%93-a-practical-data-quality-validation-app-for-microsoft-fab/5405401)
 
-![Data Quality Monitor demo](Data_Days_Fabric_App.gif)
+![Data Quality Monitor demo](DataDays_Fabric_App.gif) 
 
 ## Overview
 
